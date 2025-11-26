@@ -1,0 +1,6 @@
+jax[tpu]>=0.4.13
+jax-md>=0.2.8
+pubchempy
+rdkit
+dm-haiku
+optax
